@@ -41,7 +41,7 @@ export function About() {
         </p>
         
         <p className="details">
-          Recently, I've been focused on full-stack development, cybersecurity, and machine learning. I built an asynchronous image processing backend called ZotImage, developed a spatial intelligence engine for Plotwise, and built an arbitrage prediction market trading bot from scratch.
+          Recently, I've been focused on backend development, machine learning, and cybersecurity. I built an asynchronous image processing backend called ZotImage, developed a spatial intelligence engine for Plotwise, and built an arbitrage prediction market trading bot from scratch.
         </p>
         
         <p className="details">

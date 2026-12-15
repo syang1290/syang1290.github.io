@@ -33,10 +33,10 @@ export function Resume() {
         <section className="resume-section">
           <h2 className="section-title">Skills</h2>
           <ul className="skills-list">
-            <li><strong>Languages:</strong> Java, Python, HTML, Javascript, TypeScript, CSS, SQL</li>
-            <li><strong>Frameworks:</strong> FastAPI, Redis, Celery, TensorFlow, Flask, Vite/React, TailwindCSS, SQLite</li>
-            <li><strong>Platforms:</strong> VS Code, GitHub, IntelliJ, Docker, AWS S3</li>
-            <li><strong>Skills:</strong> Strong Communication, System Design and Leadership Skills</li>
+            <li><strong>Languages:</strong> Python, C++, Java, SQL, JavaScript, TypeScript, HTML/CSS</li>
+            <li><strong>ML/Frameworks:</strong> FastAPI, Redis, Celery, TensorFlow, Flask, Vite/React, TailwindCSS, SQLite</li>
+            <li><strong>Security & Cloud:</strong> Wireshark, Splunk, Auditd, NGINX, Docker, Kubernetes, AWS</li>
+            <li><strong>Tools & Concepts:</strong> Multimodal LLMs, Computer Vision, API Design, System Architecture, CI/CD</li>
           </ul>
         </section>
 
